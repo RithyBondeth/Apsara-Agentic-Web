@@ -1,11 +1,6 @@
-import type { Metadata } from "next";
-import { ChatClient } from "./_chat-client";
-
-export const metadata: Metadata = {
-  title: "Chat | Apsara",
-  description: "Apsara agentic coding assistant — web chat interface.",
-};
+import { redirect } from "next/navigation";
+import { siteRoutes } from "@/utils/constants/site-routes";
 
 export default function ChatPage() {
-  return <ChatClient />;
+  redirect(siteRoutes.install);
 }
