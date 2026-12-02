@@ -12,7 +12,7 @@ import LandingLanguageToggle from "@/components/landing/landing-language-toggle"
 import { siteRoutes } from "@/utils/constants/site-routes";
 import { cn } from "@/lib/utils";
 
-const logoSrc = "/assets/makor/head.png";
+const logoSrc = "/assets/brand/app-icon.png";
 
 type LandingHeaderProps = {
   brand: LandingCopy["brand"];
@@ -64,7 +64,7 @@ export default function LandingHeader({
                 height={44}
                 sizes="44px"
                 preload
-                className="landing-makor-pixel size-9 object-contain sm:size-11"
+                className="landing-brand-pixel size-9 object-contain sm:size-11"
               />
             </span>
             <div className="landing-brand-wordmark">

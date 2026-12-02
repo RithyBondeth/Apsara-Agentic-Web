@@ -25,7 +25,7 @@ The site is documentation and distribution only. There is no Apsara sign-up, no 
 - **Landing pages:** product, capabilities, workflow, install, and private-alpha routes.
 - **English and Khmer localization**, with the language preference kept in a cookie and Khmer typography tuned for Noto Sans Khmer.
 - **Light and dark themes** through `next-themes`, controlled by a shared circular icon toggle.
-- **Makor brand identity:** the pixel Makara mascot, a gold, blue, charcoal and ivory palette, and Khmer-inspired lotus and carved-frame ornaments.
+- **Apsara brand identity:** a pixel-art Apsara dancer, a gold, blue, charcoal and ivory palette, and Khmer-inspired lotus and carved-frame ornaments.
 - **GSAP choreography:** ornament line drawing, staggered reveals, a pinned workflow section, and pointer-reactive lighting. Animations respect `prefers-reduced-motion`.
 - **Illustrative terminal showcase** that previews a CLI session without running any commands.
 - **Generated Open Graph image** and a custom 404 page.
@@ -79,13 +79,13 @@ Apsara-Agentic-Web/
 │   ├── (landing)/        # capabilities, install, private-alpha, product, workflow
 │   ├── (product)/chat/   # Chat route
 │   ├── fonts/            # Self-hosted Noto Sans Khmer and Press Start 2P
-│   ├── globals.css       # Shared Makor brand tokens
+│   ├── globals.css       # Shared Apsara brand tokens
 │   └── landing.css       # Landing-page refinements
 ├── components/
 │   ├── landing/          # Hero, features, showcase, install, footer, ornaments
 │   └── ui/               # Shared UI primitives
 ├── language/             # English and Khmer landing copy
-├── public/assets/makor/  # Makor mascot sprite data
+├── public/assets/brand/  # Apsara artwork and app icon
 └── utils/                # Routes and locale helpers
 ```
 

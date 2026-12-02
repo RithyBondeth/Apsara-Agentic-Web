@@ -137,7 +137,6 @@ export default function LandingShowcaseTerminal({
               <p className="text-[#a9adb7]">
                 AI coding assistance in your terminal
               </p>
-              <p className="text-[#fad88f]">Makor · Apsara’s pixel mascot</p>
             </div>
 
             <div className="mt-5 space-y-3 text-[10px] leading-[1.55] sm:text-[11px]">
@@ -164,13 +163,13 @@ export default function LandingShowcaseTerminal({
               <div data-cli-block data-pause="0.18">
                 <p className="flex items-center gap-2 text-[#fad88f]">
                   <Image
-                    src="/assets/makor/head.png"
-                    alt="Makor"
+                    src="/assets/brand/thinking.png"
+                    alt=""
                     width={24}
-                    height={24}
-                    className="landing-makor-pixel"
+                    height={33}
+                    className="landing-brand-pixel"
                   />
-                  Makor · thinking
+                  Thinking
                 </p>
                 <p className="mt-2 max-w-2xl text-[#f5f1e9]">
                   I found the API routes and prepared a health endpoint.
@@ -209,7 +208,7 @@ export default function LandingShowcaseTerminal({
                 className="flex items-center gap-2 text-[#6096fa]"
               >
                 <span className="landing-terminal-caret">⠸</span>
-                <span>Makor is checking the work</span>
+                <span>Checking the changes</span>
                 <span className="text-[#8c8276]">3s</span>
               </div>
             </div>

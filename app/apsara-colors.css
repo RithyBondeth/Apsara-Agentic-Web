@@ -1,0 +1,104 @@
+/* Surface and status values follow ApsaraTokens in the Desktop app's app_theme.dart. */
+:root {
+  color-scheme: light;
+  --bg-canvas: #f4f2ea;
+  --bg-surface: #ebe8de;
+  --bg-panel: #fcfaf2;
+  --bg-panel-elevated: #e1ddd0;
+  --bg-code: #f0ede3;
+  --ink-primary: #1a202c;
+  --ink-secondary: #333c4e;
+  --ink-muted: #535c6b;
+  --ascii-ink: #7d8594;
+  --line-subtle: #dad6c9;
+  --line-strong: #c2bdb0;
+  --specular: #fcfaf2;
+
+  --brand-gold: #a66e1b;
+  --gold: #8c5b12;
+  --brand-azure: #2e6fd8;
+  --blue: #205cb9;
+  --emerald: #246e47;
+  --coral: #aa362f;
+  --btn-gold-bg: var(--gold);
+  --btn-gold-fg: var(--bg-panel);
+  --btn-gold-hover: color-mix(in srgb, var(--gold) 86%, var(--ink-primary));
+  --focus: var(--gold);
+  --workspace-shadow: 0 24px 54px -20px #33281742, 0 5px 15px -7px #33281736;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #12151e;
+  --bg-surface: #0e1119;
+  --bg-panel: #1c2332;
+  --bg-panel-elevated: #232b3d;
+  --bg-code: #0f131c;
+  --ink-primary: #f3efe7;
+  --ink-secondary: #d5dae5;
+  --ink-muted: #9ba5b9;
+  --ascii-ink: var(--ink-muted);
+  --line-subtle: #293246;
+  --line-strong: #3a4660;
+  --specular: #f3efe70d;
+
+  --brand-gold: #edc78b;
+  --gold: var(--brand-gold);
+  --brand-azure: #61a4ff;
+  --blue: var(--brand-azure);
+  --emerald: #54c488;
+  --coral: #ef6c62;
+  --btn-gold-fg: #18150e;
+  --btn-gold-hover: #f7d8a5;
+  --workspace-shadow: 0 24px 60px -20px #0009, 0 5px 16px -7px #0007;
+}
+
+:root {
+  /* Terminals intentionally use the desktop's dusk surfaces in either theme. */
+  --bg-terminal: #0f131c;
+  --bg-terminal-bar: #1c2332;
+  --terminal-surface: #12151e;
+  --terminal-border: #293246;
+  --terminal-ink: #f3efe7;
+  --terminal-secondary: #d5dae5;
+  --terminal-muted: #9ba5b9;
+  --terminal-gold: #edc78b;
+  --terminal-blue: #61a4ff;
+  --terminal-success: #54c488;
+  --terminal-danger: #ef6c62;
+  --terminal-action-ink: #18150e;
+
+  --bg-nav: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+  --gold-bright: var(--btn-gold-hover);
+  --gold-dim: color-mix(in srgb, var(--brand-gold) 12%, transparent);
+  --gold-border: color-mix(in srgb, var(--brand-gold) 50%, var(--line-subtle));
+  --gold-glow: color-mix(in srgb, var(--brand-gold) 20%, transparent);
+  --blue-dim: color-mix(in srgb, var(--brand-azure) 10%, transparent);
+  --blue-border: color-mix(in srgb, var(--brand-azure) 42%, var(--line-subtle));
+  --emerald-dim: color-mix(in srgb, var(--emerald) 11%, transparent);
+  --coral-dim: color-mix(in srgb, var(--coral) 11%, transparent);
+  --btn-gold-border: var(--btn-gold-bg);
+  --grid-dot: color-mix(in srgb, var(--ink-muted) 20%, transparent);
+  --grid-line: color-mix(in srgb, var(--ink-muted) 7%, transparent);
+  --grid-major: color-mix(in srgb, var(--ink-muted) 13%, transparent);
+  --spotlight-color: var(--gold-dim);
+
+  --background: var(--bg-canvas);
+  --foreground: var(--ink-primary);
+  --card: var(--bg-panel);
+  --card-foreground: var(--ink-primary);
+  --popover: var(--bg-panel);
+  --popover-foreground: var(--ink-primary);
+  --primary: var(--btn-gold-bg);
+  --primary-foreground: var(--btn-gold-fg);
+  --secondary: var(--bg-surface);
+  --secondary-foreground: var(--ink-primary);
+  --muted: var(--bg-surface);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--gold-dim);
+  --accent-foreground: var(--ink-primary);
+  --destructive: var(--coral);
+  --border: var(--line-subtle);
+  --input: var(--bg-surface);
+  --ring: var(--focus);
+}

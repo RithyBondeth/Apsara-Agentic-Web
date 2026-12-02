@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./apsara-colors.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -9,900 +10,379 @@
   --font-sans: var(--font-sans);
   --font-mono: var(--font-mono);
   --font-heading: var(--font-heading);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
   --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
   --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
   --color-card: var(--card);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
 }
 
-/* Makor brand palette. Light mode uses deeper gold and blue for readable text;
-   buttons and pixel artwork retain the approved mascot colors. */
 :root {
-  --makor-gold: #FAD88F;
-  --makor-blue: #6096FA;
-  --makor-charcoal: #181C25;
-  --makor-ivory: #F5F1E9;
-  color-scheme: light;
-
-  --l-ground: #F5F1E9;
-  --l-surface: #FFFDFA;
-  --l-surface-high: #ECE8DF;
-  --l-ink: #181C25;
-  --l-ink-muted: #64666D;
-  --l-line: #DDD8CE;
-
-  --l-accent: #825B28;
-  --l-accent-strong: #68471E;
-  --l-accent-soft: #A77635;
-  --l-on-accent: #FFFFFF;
-
-  --l-spectrum-1: #825B28;
-  --l-spectrum-2: #295CA3;
-  --l-spectrum-3: #825B28;
-  --l-spectrum-4: #295CA3;
-
-  --l-btn-from: var(--makor-gold);
-  --l-btn-to: var(--makor-gold);
-  --l-btn-fg: var(--makor-charcoal);
-  --l-btn-shadow: #181C2514;
-  --l-glow-a: #6096FA0A;
-  --l-glow-b: #FAD88F0A;
-  --l-glow-center: #FAD88F0A;
-  --l-tile-from: #F5E9D1;
-  --l-tile-to: #F5E9D1;
-  --l-tile-fg: #825B28;
-  --l-term-top: #181C25;
-  --l-term-bottom: #12151D;
-  --l-term-glow-a: #6096FA00;
-  --l-term-glow-b: #FAD88F00;
-  --l-term-line: #303743;
-  --l-dot: #181C2514;
-  --l-shadow: #181C25;
-  --l-glass-from: #FFFDFAF2;
-  --l-glass-to: #FFFDFAF2;
-  --l-inset: #FFFFFF80;
-
-  --background: var(--l-ground);
-  --foreground: var(--l-ink);
-  --card: var(--l-surface);
-  --card-foreground: var(--l-ink);
-  --popover: var(--l-surface);
-  --popover-foreground: var(--l-ink);
-  --primary: var(--l-btn-from);
-  --primary-foreground: var(--l-btn-fg);
-  --secondary: var(--l-surface-high);
-  --secondary-foreground: var(--l-ink);
-  --muted: var(--l-surface-high);
-  --muted-foreground: var(--l-ink-muted);
-  --accent: var(--l-tile-from);
-  --accent-foreground: var(--l-ink);
-  --destructive: oklch(0.55 0.2 27);
-  --border: var(--l-line);
-  --input: var(--l-surface-high);
-  --ring: var(--l-accent);
-  --chart-1: var(--l-spectrum-4);
-  --chart-2: var(--l-spectrum-3);
-  --chart-3: var(--l-spectrum-2);
-  --chart-4: var(--l-spectrum-1);
-  --chart-5: var(--l-ink-muted);
-  --radius: 1rem;
-  --font-sans: var(--font-ubuntu);
-  --font-mono: var(--font-ibm-plex-mono);
-  --font-heading: var(--font-ubuntu);
-  --sidebar: var(--l-surface);
-  --sidebar-foreground: var(--l-ink);
-  --sidebar-primary: var(--l-btn-from);
-  --sidebar-primary-foreground: var(--l-btn-fg);
-  --sidebar-accent: var(--l-surface-high);
-  --sidebar-accent-foreground: var(--l-ink);
-  --sidebar-border: var(--l-line);
-  --sidebar-ring: var(--l-accent);
+  --font-sans: var(--font-ubuntu), var(--font-khmer), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --font-ibm-plex-mono: var(--font-mono);
+  --font-mono: var(--font-jetbrains-mono), var(--font-khmer), ui-monospace, monospace;
 }
 
-.dark {
-  color-scheme: dark;
-
-  --l-ground: #12151D;
-  --l-surface: #181C25;
-  --l-surface-high: #202632;
-  --l-ink: var(--makor-ivory);
-  --l-ink-muted: #A9ADB7;
-  --l-line: #303743;
-
-  --l-accent: var(--makor-gold);
-  --l-accent-strong: #E7BF72;
-  --l-accent-soft: #FCE5B5;
-  --l-on-accent: var(--makor-charcoal);
-
-  --l-spectrum-1: var(--makor-gold);
-  --l-spectrum-2: var(--makor-blue);
-  --l-spectrum-3: var(--makor-gold);
-  --l-spectrum-4: var(--makor-blue);
-
-  --l-btn-from: var(--makor-gold);
-  --l-btn-to: var(--makor-gold);
-  --l-btn-fg: var(--makor-charcoal);
-  --l-btn-shadow: #00000026;
-  --l-glow-a: #6096FA0A;
-  --l-glow-b: #FAD88F0A;
-  --l-glow-center: #FAD88F0A;
-  --l-tile-from: #FAD88F0F;
-  --l-tile-to: #FAD88F0F;
-  --l-tile-fg: var(--makor-gold);
-  --l-term-top: #181C25;
-  --l-term-bottom: #12151D;
-  --l-term-glow-a: #6096FA00;
-  --l-term-glow-b: #FAD88F00;
-  --l-term-line: #303743;
-  --l-dot: #F5F1E914;
-  --l-shadow: #000000;
-  --l-glass-from: #181C25F2;
-  --l-glass-to: #181C25F2;
-  --l-inset: #FFFFFF06;
-
-  --background: var(--l-ground);
-  --foreground: var(--l-ink);
-  --card: var(--l-surface);
-  --card-foreground: var(--l-ink);
-  --popover: var(--l-surface);
-  --popover-foreground: var(--l-ink);
-  --primary: var(--l-btn-from);
-  --primary-foreground: var(--l-btn-fg);
-  --secondary: var(--l-surface-high);
-  --secondary-foreground: var(--l-ink);
-  --muted: var(--l-surface-high);
-  --muted-foreground: var(--l-ink-muted);
-  --accent: var(--l-tile-from);
-  --accent-foreground: var(--l-ink);
-  --destructive: oklch(0.65 0.22 25);
-  --border: var(--l-line);
-  --input: var(--l-surface-high);
-  --ring: var(--l-accent);
-  --chart-1: var(--l-spectrum-4);
-  --chart-2: var(--l-spectrum-3);
-  --chart-3: var(--l-spectrum-2);
-  --chart-4: var(--l-spectrum-1);
-  --chart-5: var(--l-ink-muted);
-  --sidebar: var(--l-surface);
-  --sidebar-foreground: var(--l-ink);
-  --sidebar-primary: var(--l-btn-from);
-  --sidebar-primary-foreground: var(--l-btn-fg);
-  --sidebar-accent: var(--l-surface-high);
-  --sidebar-accent-foreground: var(--l-ink);
-  --sidebar-border: var(--l-line);
-  --sidebar-ring: var(--l-accent);
+/* Use the Khmer font's width axis so consonants and combining marks shape naturally. */
+.leading-khmer {
+  line-height: 1.4;
 }
 
-html[lang="km"] {
-  --font-sans: var(--font-khmer);
-  --font-heading: var(--font-khmer);
+.locale-km {
+  --font-khmer-ui: var(--font-khmer), var(--font-ubuntu), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-khmer-ui);
+  font-family: var(--font-khmer-ui);
 }
 
-.landing-locale-km {
-  --khmer-tracking: -0.02em;
-  --khmer-word-spacing: -0.08em;
-  font-family: var(--font-khmer), "Noto Sans Khmer", sans-serif;
-  font-optical-sizing: auto;
-  font-feature-settings: normal;
-  font-kerning: normal;
-  font-stretch: 95%;
-  font-synthesis: none;
-  letter-spacing: var(--khmer-tracking);
-  word-spacing: var(--khmer-word-spacing);
-  text-rendering: optimizeLegibility;
-}
-
-/* Khmer UI labels must not fall back to the Latin-only terminal font.
-   Code samples declare lang="en" to retain their monospace typography. */
-.landing-locale-km .font-mono:not(:lang(en)),
-.landing-preserved [lang="km"] {
-  font-family: var(--font-khmer), "Noto Sans Khmer", sans-serif;
-  letter-spacing: var(--khmer-tracking, -0.02em);
-}
-
-.landing-locale-km .font-heading,
-.landing-locale-km h1,
-.landing-locale-km h2,
-.landing-locale-km h3,
-.landing-locale-km h4 {
-  --khmer-tracking: -0.04em;
-  font-family: var(--font-khmer), "Noto Sans Khmer", sans-serif;
-  font-stretch: 90%;
-  letter-spacing: var(--khmer-tracking);
-}
-
-/* Keep the same optical spacing on nested spans and whole Khmer text runs.
-   Do not split syllables into separate elements for styling or animation. */
-.landing-locale-km :where(*):not(:lang(en)) {
-  letter-spacing: var(--khmer-tracking);
-  word-spacing: var(--khmer-word-spacing);
-}
-
-.landing-locale-km h1 {
-  font-weight: 700;
-}
-
-.landing-locale-km :lang(en) {
-  font-stretch: normal;
-}
-
-.landing-locale-km [lang="en"] {
+#apsara-root:lang(km),
+#apsara-root :lang(km) {
+  font-variation-settings: "wdth" 94;
   letter-spacing: normal;
+  word-spacing: -0.035em;
+}
+
+.locale-km :where(h1, h2, h3, h4):lang(km) {
+  line-height: 1.4;
+}
+
+.locale-km :where(p, li):lang(km) {
+  line-height: 1.6;
+}
+
+.locale-km .font-mono:lang(km) {
+  font-family: var(--font-khmer-ui);
+}
+
+.locale-km [lang="en"] {
+  font-variation-settings: normal;
   word-spacing: normal;
 }
 
-.landing-locale-km :where(h1, h2, h3, h4) {
-  line-height: 1.18;
+.locale-km [lang="en"].font-mono,
+.locale-km :is(code, pre)[lang="en"] {
+  font-family: var(--font-jetbrains-mono), monospace;
 }
 
-.landing-locale-km :where(p, li, a, button) {
-  line-height: 1.7;
-}
+/* ── Base styles ────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
 
-.landing-locale-km :where(.leading-6, .leading-7, .leading-8, .leading-relaxed) {
-  line-height: 1.85;
-}
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+  }
 
-@utility text-balance {
-  text-wrap: balance;
-}
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    overscroll-behavior: none;
+  }
 
-/* Hide scrollbar cross-browser without disabling scroll */
-@utility scrollbar-none {
-  scrollbar-width: none;
-  &::-webkit-scrollbar {
-    display: none;
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  :where(a, button, input, [tabindex]):focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
   }
 }
 
-@utility landing-nav-bar {
-  background: linear-gradient(180deg, var(--l-glass-from), var(--l-glass-to));
-  border: 1px solid var(--l-line);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 8px 32px oklch(from var(--l-shadow) l c h / 0.14),
-    0 1px 4px oklch(from var(--l-shadow) l c h / 0.07);
-  backdrop-filter: blur(24px);
-}
-
-@utility landing-glass-card {
-  background: linear-gradient(160deg, var(--l-glass-from), var(--l-glass-to));
-  border: 1px solid var(--l-line);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 24px 60px oklch(from var(--l-shadow) l c h / 0.12),
-    0 4px 16px oklch(from var(--l-shadow) l c h / 0.06);
-  backdrop-filter: blur(20px);
-}
-
-@utility landing-feature-icon {
-  background: linear-gradient(145deg, var(--l-tile-from), var(--l-tile-to));
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 6px 18px oklch(from var(--l-accent) l c h / 0.24);
-  color: var(--l-tile-fg);
-}
-
-@utility landing-step-badge {
-  background: linear-gradient(145deg, var(--l-tile-from), var(--l-tile-to));
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 8px 22px oklch(from var(--l-accent) l c h / 0.26);
-  color: var(--l-tile-fg);
-}
-
-@utility landing-cta-surface {
-  background: linear-gradient(148deg, var(--l-glass-from), var(--l-glass-to));
-  border: 1px solid var(--l-line);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 40px 100px oklch(from var(--l-accent) l c h / 0.16),
-    0 8px 32px oklch(from var(--l-shadow) l c h / 0.08);
-}
-
-@utility landing-terminal-shell {
-  background:
-    radial-gradient(circle at top right, var(--l-term-glow-b), transparent 32%),
-    radial-gradient(circle at bottom left, var(--l-term-glow-a), transparent 36%),
-    linear-gradient(180deg, var(--l-term-top), var(--l-term-bottom));
-  border: 1px solid var(--l-term-line);
-  box-shadow: 0 28px 90px oklch(from var(--l-shadow) l c h / 0.4);
-}
-
-@utility landing-gradient-text {
-  background-image: linear-gradient(
-    125deg,
-    var(--l-spectrum-1),
-    var(--l-spectrum-2) 38%,
-    var(--l-spectrum-3) 70%,
-    var(--l-spectrum-4)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@utility landing-eyebrow {
-  color: var(--l-accent);
-  font-size: 0.72rem;
+/* ── Skip link ──────────────────────────────────────────────────────────── */
+.apsara-skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 120;
+  transform: translateY(-220%);
+  background: var(--btn-gold-bg);
+  color: var(--btn-gold-fg);
   font-weight: 700;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
+  padding: 0.65rem 1.1rem;
+  border-radius: 0.5rem;
+  transition: transform 180ms ease;
 }
 
-[data-gsap-float],
-[data-gsap-drift] {
-  will-change: transform;
+.apsara-skip-link:focus {
+  transform: translateY(0);
 }
 
-@keyframes terminal-caret {
-  0%,
-  45% {
+/* ── Modern Surfaces, Grid Pattern & Motion Utilities ───────────────────── */
+@layer components {
+  /* Tinted section band matching elearning.apsara.social */
+  .landing-section-tinted {
+    background: color-mix(in srgb, var(--bg-surface) 58%, var(--bg-canvas));
+  }
+
+  .minimal-block {
+    position: relative;
+    background: var(--bg-panel);
+    border: 1px solid var(--line-subtle);
+    border-radius: 1rem;
+    box-shadow:
+      inset 0 1px 0 var(--specular),
+      0 2px 10px -4px rgba(0, 0, 0, 0.08);
+    transition:
+      border-color 240ms ease,
+      background-color 240ms ease,
+      box-shadow 260ms ease,
+      transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Signature interactive card lift + icon micro-tilt */
+  .landing-interactive-card {
+    position: relative;
+    background: var(--bg-panel);
+    border: 1px solid var(--line-subtle);
+    border-radius: 1rem;
+    box-shadow:
+      inset 0 1px 0 var(--specular),
+      0 2px 10px -4px rgba(0, 0, 0, 0.08);
+    transition:
+      transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 240ms ease,
+      box-shadow 260ms ease,
+      background-color 240ms ease;
+  }
+
+  .landing-interactive-card:hover {
+    border-color: var(--gold-border);
+    background: var(--bg-panel-elevated);
+  }
+
+  .voxel-block-spotlight::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    opacity: 0;
+    background: radial-gradient(
+      360px circle at var(--mx, 50%) var(--my, 50%),
+      var(--spotlight-color),
+      transparent 65%
+    );
+    transition: opacity 320ms ease;
+  }
+
+  .voxel-block-spotlight:hover::before {
     opacity: 1;
   }
-  46%,
+
+  .minimal-terminal {
+    position: relative;
+    background: var(--bg-terminal);
+    color: var(--terminal-ink);
+    border: 1px solid var(--line-subtle);
+    border-radius: 1.15rem;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.07),
+      0 28px 80px -24px rgba(0, 0, 0, 0.52),
+      0 8px 24px -12px rgba(0, 0, 0, 0.32);
+  }
+
+  .dark .minimal-terminal {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  /* Glassmorphic floating micro-badges */
+  .glass-badge {
+    background: color-mix(in srgb, var(--bg-panel) 84%, transparent);
+    border: 1px solid var(--line-subtle);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow:
+      inset 0 1px 0 var(--specular),
+      0 14px 36px -14px rgba(0, 0, 0, 0.35);
+  }
+
+  .section-accent {
+    color: var(--gold);
+  }
+
+  .pixel-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--btn-gold-bg);
+    color: var(--btn-gold-fg);
+    border: 1px solid var(--btn-gold-border);
+    border-radius: 0.5rem;
+    font-weight: 700;
+    transition: background-color 105ms ease, border-color 105ms ease;
+  }
+
+  .pixel-btn-primary:hover {
+    background: var(--btn-gold-hover);
+    border-color: var(--btn-gold-hover);
+  }
+
+  .pixel-btn-secondary {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: color-mix(in srgb, var(--bg-panel) 80%, transparent);
+    color: var(--ink-primary);
+    border: 1px solid var(--line-strong);
+    border-radius: 0.5rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    transition:
+      border-color 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .pixel-btn-secondary:hover {
+    border-color: var(--gold-border);
+    background: var(--bg-panel-elevated);
+  }
+
+  /* Rounded-xl icon toggles matching elearning.apsara.social */
+  .landing-icon-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--line-subtle);
+    border-radius: 0.5rem;
+    background: color-mix(in srgb, var(--bg-panel) 72%, transparent);
+    color: var(--ink-secondary);
+    cursor: pointer;
+    transition:
+      border-color 180ms ease,
+      color 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .landing-icon-toggle:hover {
+    color: var(--ink-primary);
+    border-color: var(--line-strong);
+    background: var(--bg-panel-elevated);
+  }
+
+  .landing-control-icon {
+    animation: pixel-pop 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+/* ── Pixel Art Helpers ──────────────────────────────────────────────────── */
+.pixel-sprite {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pixel-float {
+  animation: pixel-float 5.2s ease-in-out infinite;
+}
+
+.pixel-float-delayed {
+  animation: pixel-float 6.2s ease-in-out 1.4s infinite;
+}
+
+.pixel-blink {
+  animation: pixel-caret 1s steps(1, end) infinite;
+}
+
+/* ── Keyframes ──────────────────────────────────────────────────────────── */
+@keyframes pixel-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pixel-pop {
+  from {
+    opacity: 0.35;
+    transform: scale(0.84);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pixel-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
   100% {
     opacity: 0;
   }
 }
 
-@utility landing-terminal-caret {
-  animation: terminal-caret 1s steps(1, end) infinite;
-}
-
-/* ── Landing signature motion & texture ─────────────────────────────────
-   Scroll-scrubbed animations (thread draw, terminal straighten) need real
-   layout below the fold, so sections stay fully rendered — no
-   content-visibility skipping here.
-   ─────────────────────────────────────────────────────────────────────── */
-
-/* 3D tilt cards — GSAP owns `transform`; the CSS hover lift uses the
-   separate `translate` property so the two never fight. */
-[data-tilt] {
-  transform-style: preserve-3d;
-  will-change: transform;
-}
-
-.landing-tilt-glare {
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  opacity: 0;
-  background: radial-gradient(
-    480px circle at var(--glare-x, 50%) var(--glare-y, 40%),
-    oklch(1 0 0 / 0.5),
-    transparent 55%
-  );
-  mix-blend-mode: soft-light;
-  transition: opacity 0.35s ease;
-}
-
-[data-tilt]:hover .landing-tilt-glare {
-  opacity: 1;
-}
-
-.dark .landing-tilt-glare {
-  background: radial-gradient(
-    480px circle at var(--glare-x, 50%) var(--glare-y, 40%),
-    oklch(1 0 0 / 0.22),
-    transparent 55%
-  );
-}
-
-/* Rotating conic border around the CTA surface */
-@property --landing-ring-angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
-.landing-cta-ring {
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1.5px;
-  background: conic-gradient(
-    from var(--landing-ring-angle),
-    transparent 0deg,
-    var(--l-spectrum-4) 40deg,
-    var(--l-spectrum-3) 88deg,
-    transparent 150deg,
-    transparent 205deg,
-    var(--l-spectrum-1) 265deg,
-    transparent 330deg
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  mask-composite: exclude;
-  animation: landing-ring-turn 9s linear infinite;
-}
-
-@keyframes landing-ring-turn {
-  to {
-    --landing-ring-angle: 360deg;
+@keyframes sprite-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.95);
   }
-}
-
-/* Shimmer sweep across primary CTAs */
-.landing-btn-shimmer {
-  position: relative;
-  overflow: hidden;
-}
-
-.landing-btn-shimmer::after {
-  content: "";
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    115deg,
-    transparent 32%,
-    oklch(1 0 0 / 0.32) 50%,
-    transparent 68%
-  );
-  transform: translateX(-160%);
-  animation: landing-shimmer-sweep 3.6s ease-in-out infinite;
-}
-
-@keyframes landing-shimmer-sweep {
-  0%,
-  58% {
-    transform: translateX(-160%);
-  }
-  92%,
   100% {
-    transform: translateX(160%);
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
 }
 
-/* Blur-heavy decorative glows — promote to their own compositor layer so
-   re-paints don't cascade through the rest of the page. */
-[data-gsap-drift],
-[data-gsap-float] {
-  will-change: transform;
-  isolation: isolate;
+.animate-sprite-enter {
+  animation: sprite-enter 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* ── Dark mode overrides for landing utilities ── */
-
-.dark ::selection {
-  background: oklch(from var(--l-accent) l c h / 0.4);
-  color: var(--l-ink);
-}
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  html {
-    @apply font-sans;
-    scroll-behavior: smooth;
-  }
-  body {
-    @apply bg-background text-foreground;
-    font-family: var(--font-sans), sans-serif;
-    /* Keep the washes light — the sandstone ground must stay warm rather
-       than drifting to a cool lavender-grey under the indigo. */
-    background-image:
-      radial-gradient(
-        ellipse at 14% 0%,
-        var(--l-glow-a),
-        transparent 30%
-      ),
-      radial-gradient(
-        ellipse at 86% 4%,
-        var(--l-glow-b),
-        transparent 28%
-      ),
-      radial-gradient(
-        circle at 50% 55%,
-        var(--l-glow-center),
-        transparent 46%
-      ),
-      var(--l-ground);
-    -webkit-overflow-scrolling: touch;
-    overflow-x: hidden;
-    /* Prevent rubber-band scroll from leaking into parent frames / triggering
-       back-navigation on horizontal overscroll */
-    overscroll-behavior: none;
-  }
-  .dark body {
-    background-image:
-      radial-gradient(
-        ellipse at 14% 0%,
-        var(--l-glow-a),
-        transparent 30%
-      ),
-      radial-gradient(
-        ellipse at 86% 4%,
-        var(--l-glow-b),
-        transparent 28%
-      ),
-      radial-gradient(
-        circle at 50% 55%,
-        var(--l-glow-center),
-        transparent 44%
-      ),
-      var(--l-ground);
-  }
-  h1,
-  h2,
-  h3,
-  h4 {
-    text-wrap: balance;
-  }
-  ::selection {
-    background: oklch(from var(--l-accent) l c h / 0.24);
-    color: var(--l-ink);
-  }
-  a {
-    text-decoration: none;
-  }
-}
-
-/* ── Developer interface direction ───────────────────────────────────── */
-
-.landing-editor-stage {
-  perspective: 1500px;
-  transform-style: preserve-3d;
-}
-
-.landing-editor-shell {
-  border: 1px solid oklch(1 0 0 / 0.11);
-  background: #0a0d11;
-  box-shadow:
-    0 0 0 1px oklch(0 0 0 / 0.38),
-    0 36px 100px oklch(0 0 0 / 0.5),
-    0 0 90px var(--l-glow-a);
-  transform: rotateY(-2deg) rotateX(1deg);
-  transform-origin: 50% 50%;
-}
-
-.landing-editor-shell::before {
-  content: "";
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  background: linear-gradient(
-    115deg,
-    oklch(1 0 0 / 0.055),
-    transparent 24%,
-    transparent 70%,
-    oklch(1 0 0 / 0.025)
-  );
-}
-
-.landing-editor-shadow {
-  pointer-events: none;
-  position: absolute;
-  z-index: -1;
-  inset: 12% 8% -8%;
-  background: linear-gradient(
-    125deg,
-    var(--l-spectrum-2),
-    var(--l-spectrum-3),
-    var(--l-spectrum-4)
-  );
-  filter: blur(60px);
-  opacity: 0.18;
-  transform: translateZ(-100px);
-}
-
-.landing-code-scan {
-  pointer-events: none;
-  position: absolute;
-  z-index: 4;
-  inset-inline: 0;
-  top: -20%;
-  height: 28%;
-  opacity: 0.2;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    var(--l-spectrum-2),
-    transparent
-  );
-  filter: blur(18px);
-  animation: landing-code-scan 7s ease-in-out infinite;
-}
-
-@keyframes landing-code-scan {
-  0%,
-  12% {
-    transform: translateY(-120%);
-  }
-  72%,
-  100% {
-    transform: translateY(540%);
-  }
-}
-
-.landing-orbit-chip {
-  border: 1px solid oklch(1 0 0 / 0.12);
-  background: oklch(0.17 0.014 270 / 0.82);
-  box-shadow:
-    inset 0 1px 0 oklch(1 0 0 / 0.08),
-    0 18px 50px oklch(0 0 0 / 0.36);
-  padding: 0.65rem 0.8rem;
-  color: oklch(0.86 0.04 275);
-  backdrop-filter: blur(18px);
-  font-family: var(--font-mono), monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.landing-syntax-violet {
-  color: #c792ea;
-}
-
-.landing-syntax-blue {
-  color: #82aaff;
-}
-
-.landing-syntax-cyan {
-  color: #89ddff;
-}
-
-.landing-syntax-green {
-  color: #c3e88d;
-}
-
-.landing-syntax-pink {
-  color: #f78cdb;
-}
-
-.landing-story-card {
-  transition: opacity 0.25s ease;
-}
-
-.landing-cli-pixel-logo {
-  --landing-cli-pixel-size: clamp(6px, 0.8vw, 10px);
-
-  display: grid;
-  grid-template-columns: repeat(29, var(--landing-cli-pixel-size));
-  grid-template-rows: repeat(5, var(--landing-cli-pixel-size));
-  gap: 1px;
-  width: max-content;
-  margin-inline: auto;
-}
-
-.landing-cli-pixel {
-  width: var(--landing-cli-pixel-size);
-  height: var(--landing-cli-pixel-size);
-  border-radius: 1px;
-}
-
-.landing-rail-core {
-  border: 1px solid var(--l-line);
-  background:
-    linear-gradient(145deg, var(--l-glass-from), var(--l-glass-to)),
-    var(--l-surface);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 18px 48px oklch(from var(--l-shadow) l c h / 0.18),
-    0 0 34px oklch(from var(--l-accent) l c h / 0.1);
-}
-
-.landing-rail-wordmark {
-  width: max-content;
-  background-image: linear-gradient(
-    90deg,
-    var(--l-spectrum-4),
-    var(--l-spectrum-3),
-    var(--l-spectrum-2),
-    var(--l-spectrum-1),
-    var(--l-spectrum-4)
-  );
-  background-position: 0% 50%;
-  background-size: 220% 100%;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(
-    0 0 18px oklch(from var(--l-spectrum-3) l c h / 0.22)
-  );
-  animation: landing-rail-spectrum 7s linear infinite;
-}
-
-@keyframes landing-rail-spectrum {
-  to {
-    background-position: 220% 50%;
-  }
-}
-
-.landing-rail-visual::after {
-  content: "";
-  position: absolute;
-  left: 1.45rem;
-  top: calc(50% - 0.35rem);
-  width: 0.7rem;
-  height: 0.7rem;
-  border: 1px solid var(--l-line);
-  background: var(--l-ground);
-  transform: rotate(45deg);
-}
-
-.landing-story-node {
-  position: absolute;
-  left: 0;
-  top: 0.3rem;
-  width: 0.95rem;
-  height: 0.95rem;
-  border: 2px solid var(--l-ground);
-  border-radius: 999px;
-  background: var(--l-accent);
-  box-shadow:
-    0 0 0 4px var(--l-line),
-    0 0 24px var(--l-btn-shadow);
-}
-
-.landing-bento-card,
-.landing-workflow-card {
-  border: 1px solid var(--l-line);
-  background:
-    linear-gradient(145deg, var(--l-glass-from), var(--l-glass-to)),
-    var(--l-surface);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 24px 70px oklch(from var(--l-shadow) l c h / 0.1);
-  backdrop-filter: blur(18px);
-}
-
-.landing-bento-card {
-  transition:
-    border-color 0.3s ease,
-    box-shadow 0.3s ease,
-    translate 0.3s ease;
-}
-
-.landing-bento-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0;
-  background: linear-gradient(
-    125deg,
-    oklch(from var(--l-spectrum-2) l c h / 0.08),
-    transparent 38%,
-    oklch(from var(--l-spectrum-3) l c h / 0.08)
-  );
-  transition: opacity 0.3s ease;
-}
-
-.landing-bento-card:hover {
-  border-color: var(--l-accent);
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 30px 90px oklch(from var(--l-shadow) l c h / 0.18),
-    0 0 60px oklch(from var(--l-accent) l c h / 0.1);
-  translate: 0 -5px;
-}
-
-.landing-bento-card:hover::before {
-  opacity: 1;
-}
-
-.landing-card-ghost-number {
-  background-image: linear-gradient(
-    145deg,
-    var(--l-spectrum-4),
-    var(--l-spectrum-3) 42%,
-    var(--l-spectrum-1)
-  );
-  background-position: 0% 50%;
-  background-size: 180% 180%;
-  background-clip: text;
-  color: transparent;
-  opacity: 0.18;
-  filter: drop-shadow(
-    0 0 24px oklch(from var(--l-spectrum-3) l c h / 0.22)
-  );
-  animation: landing-card-number-spectrum 9s ease-in-out infinite alternate;
-}
-
-.landing-bento-card:nth-child(3n + 2) .landing-card-ghost-number {
-  background-image: linear-gradient(
-    145deg,
-    var(--l-spectrum-2),
-    var(--l-spectrum-4) 48%,
-    var(--l-spectrum-3)
-  );
-}
-
-.landing-bento-card:nth-child(3n + 3) .landing-card-ghost-number {
-  background-image: linear-gradient(
-    145deg,
-    var(--l-spectrum-1),
-    var(--l-spectrum-2) 45%,
-    var(--l-spectrum-4)
-  );
-}
-
-.landing-bento-card:hover .landing-card-ghost-number {
-  opacity: 0.34;
-  filter: drop-shadow(
-    0 0 34px oklch(from var(--l-spectrum-3) l c h / 0.36)
-  );
-}
-
-@keyframes landing-card-number-spectrum {
-  to {
-    background-position: 100% 50%;
-  }
-}
-
-.landing-workflow-card {
-  box-shadow:
-    inset 0 1px 0 var(--l-inset),
-    0 20px 60px oklch(from var(--l-shadow) l c h / 0.09);
-}
-
-.dark .landing-bento-card,
-.dark .landing-workflow-card {
-  background:
-    linear-gradient(145deg, oklch(0.2 0.015 270 / 0.88), oklch(0.16 0.012 270 / 0.96)),
-    var(--l-surface);
-}
-
+/* ── Reduced Motion Safety ──────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
-  [data-gsap] {
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: none !important;
-  }
-
   html {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+  .pixel-float,
+  .pixel-float-delayed,
+  .animate-sprite-enter,
+  .landing-control-icon {
+    animation: none !important;
   }
 
+  .minimal-block,
+  .landing-interactive-card,
+  .landing-card-icon,
+  .pixel-btn-primary,
+  .pixel-btn-secondary,
+  .landing-icon-toggle {
+    transition: none !important;
+  }
 }

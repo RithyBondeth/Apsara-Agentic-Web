@@ -171,22 +171,16 @@ export default function LandingHero({ copy }: LandingHeroProps) {
               <div className="heritage-hero-frame" data-hero-frame>
                 <KhmerOrnament variant="arch" />
               </div>
-              <div data-code-orbit="makor" className="landing-makor-companion">
+              <div data-code-orbit="mascot" className="landing-brand-companion">
                 <Image
-                  src="/assets/makor/mascot.png"
-                  alt="Makor, Apsara’s gold pixel coding companion"
-                  width={240}
-                  height={160}
-                  sizes="(max-width: 640px) 140px, 180px"
+                  src="/assets/brand/mascot.png"
+                  alt=""
+                  width={480}
+                  height={642}
+                  sizes="76px"
                   preload
-                  className="landing-makor-float"
+                  className="landing-brand-float h-[100px] w-full object-contain"
                 />
-                <span className="landing-makor-caption">
-                  Makor{" "}
-                  <span className="landing-terminal-caret" aria-hidden>
-                    _
-                  </span>
-                </span>
               </div>
               <div
                 className="landing-editor-shell relative overflow-hidden rounded-xl"
