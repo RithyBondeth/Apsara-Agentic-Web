@@ -1,8 +1,9 @@
-import LandingPageShell from "@/components/landing/landing-page-shell";
+import LandingHome from "@/components/landing/landing-home";
 import { getInitialLandingLocale } from "@/utils/functions/get-initial-landing-locale";
+import "./home.css";
 
 export default async function Home() {
   const initialLocale = await getInitialLandingLocale();
 
-  return <LandingPageShell initialLocale={initialLocale} page="home" />;
+  return <LandingHome initialLocale={initialLocale} />;
 }

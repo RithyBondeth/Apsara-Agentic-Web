@@ -4,13 +4,10 @@ import { startTransition, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import LandingBehind from "@/components/landing/landing-behind";
-import LandingCta from "@/components/landing/landing-cta";
 import { landingCopy, type LandingLocale } from "@/language/landing-copy";
 import LandingFeatures from "@/components/landing/landing-features";
 import LandingFooter from "@/components/landing/landing-footer";
 import LandingHeader from "@/components/landing/landing-header";
-import LandingHero from "@/components/landing/landing-hero";
 import LandingHowItWorks from "@/components/landing/landing-how-it-works";
 import LandingInstall from "@/components/landing/landing-install";
 // LandingPageAnimations must be a regular (synchronous) import — it controls
@@ -23,8 +20,7 @@ import { LANDING_LOCALE_COOKIE } from "@/utils/functions/landing-locale";
 
 type LandingPageShellProps = {
   initialLocale: LandingLocale;
-  page?:
-    | "home"
+  page:
     | "install"
     | "product"
     | "capabilities"
@@ -35,7 +31,7 @@ type LandingPageShellProps = {
 
 export default function LandingPageShell({
   initialLocale,
-  page = "home",
+  page,
 }: LandingPageShellProps) {
   const [locale, setLocale] = useState<LandingLocale>(initialLocale);
   const isKhmer = locale === "km";
@@ -58,60 +54,49 @@ export default function LandingPageShell({
     });
   };
 
-  const pageContent =
-    page === "home" ? (
-      <>
-        <LandingHero copy={copy.hero} />
-        <LandingShowcase copy={copy.showcase} locale={locale} />
-        <LandingFeatures copy={copy.features} locale={locale} />
-        <LandingHowItWorks copy={copy.workflow} locale={locale} />
-        <LandingBehind copy={copy.behind} locale={locale} />
-        <LandingCta copy={copy.cta} locale={locale} />
-      </>
-    ) : (
-      <>
-        <div className="pt-20 sm:pt-24" />
-        {page === "not-found" && (
-          <section className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
-            <Image
-              src="/assets/makor/terminal-sprite.svg"
-              alt="Makor pixel mascot"
-              width={180}
-              height={120}
-              unoptimized
-              className="landing-makor-pixel mb-8"
-            />
-            <p className="landing-eyebrow">404</p>
-            <h1 className="font-heading mt-5 text-4xl font-bold text-foreground">
-              {isKhmer ? "រកមិនឃើញទំព័រ។" : "This path leads nowhere."}
-            </h1>
-            <p className="mt-5 text-muted-foreground">
-              {isKhmer
-                ? "ត្រឡប់ទៅទំព័រដើម ដើម្បីបន្ត។"
-                : "Makor couldn’t find this page. Head back home and try another path."}
-            </p>
-            <Link
-              href="/"
-              className="mt-8 inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground"
-            >
-              {isKhmer ? "ទៅទំព័រដើម" : "Back to home"}
-            </Link>
-          </section>
-        )}
-        {page === "product" ? (
-          <LandingShowcase copy={copy.showcase} locale={locale} standalone />
-        ) : null}
-        {page === "capabilities" ? (
-          <LandingFeatures copy={copy.features} locale={locale} standalone />
-        ) : null}
-        {page === "workflow" ? (
-          <LandingHowItWorks copy={copy.workflow} locale={locale} standalone />
-        ) : null}
-        {page === "install" || page === "private-alpha" ? (
-          <LandingInstall copy={copy.install} locale={locale} />
-        ) : null}
-      </>
-    );
+  const pageContent = (
+    <>
+      <div className="pt-20 sm:pt-24" />
+      {page === "not-found" && (
+        <section className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+          <Image
+            src="/assets/brand/error.png"
+            alt=""
+            width={112}
+            height={154}
+            className="landing-brand-pixel mb-8"
+          />
+          <p className="landing-eyebrow">404</p>
+          <h1 className="font-heading mt-5 text-4xl font-bold text-foreground">
+            {isKhmer ? "រកមិនឃើញទំព័រ។" : "This path leads nowhere."}
+          </h1>
+          <p className="mt-5 text-muted-foreground">
+            {isKhmer
+              ? "ត្រឡប់ទៅទំព័រដើម ដើម្បីបន្ត។"
+              : "Head back home or try another path."}
+          </p>
+          <Link
+            href="/"
+            className="mt-8 inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground"
+          >
+            {isKhmer ? "ទៅទំព័រដើម" : "Back to home"}
+          </Link>
+        </section>
+      )}
+      {page === "product" ? (
+        <LandingShowcase copy={copy.showcase} locale={locale} standalone />
+      ) : null}
+      {page === "capabilities" ? (
+        <LandingFeatures copy={copy.features} locale={locale} standalone />
+      ) : null}
+      {page === "workflow" ? (
+        <LandingHowItWorks copy={copy.workflow} locale={locale} standalone />
+      ) : null}
+      {page === "install" || page === "private-alpha" ? (
+        <LandingInstall copy={copy.install} locale={locale} />
+      ) : null}
+    </>
+  );
 
   return (
     <div

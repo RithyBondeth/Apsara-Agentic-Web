@@ -45,12 +45,11 @@ export default function LandingCta({
           <div className="relative">
             <KhmerOrnament variant="lotus" className="heritage-cta-lotus" />
             <Image
-              src="/assets/makor/terminal-sprite.svg"
-              alt="Makor pixel mascot"
-              width={144}
-              height={96}
-              unoptimized
-              className="landing-cta-makor landing-makor-float mx-auto mb-8"
+              src="/assets/brand/mascot.png"
+              alt=""
+              width={96}
+              height={128}
+              className="landing-cta-mascot landing-brand-float mx-auto mb-8"
             />
             <p data-gsap="cta-head" className={eyebrowClassName}>
               {copy.eyebrow}

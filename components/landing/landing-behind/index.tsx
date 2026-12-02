@@ -51,12 +51,12 @@ export default function LandingBehind({ copy, locale }: LandingBehindProps) {
           <article
             data-gsap="behind-mascot"
             className="landing-behind-card landing-behind-mascot relative min-w-0 overflow-hidden p-6 sm:p-8 lg:col-span-7"
-            aria-labelledby="meet-makor-title"
+            aria-labelledby="apsara-artwork-title"
           >
             <KhmerOrnament variant="corner" className="heritage-card-corner" />
             <p className={eyebrowClassName}>{copy.mascot.eyebrow}</p>
             <h3
-              id="meet-makor-title"
+              id="apsara-artwork-title"
               className="font-heading mt-4 text-3xl font-semibold tracking-[-0.025em] text-foreground sm:text-4xl"
             >
               {copy.mascot.title}
@@ -64,12 +64,12 @@ export default function LandingBehind({ copy, locale }: LandingBehindProps) {
             <div className="mt-8 grid items-center gap-7 sm:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
               <figure>
                 <Image
-                  src="/assets/makor/mascot.png"
+                  src="/assets/brand/mascot.png"
                   alt={copy.mascot.imageAlt}
                   width={480}
-                  height={320}
+                  height={642}
                   sizes="(max-width: 640px) 85vw, (max-width: 1024px) 40vw, 24vw"
-                  className="landing-makor-pixel mx-auto h-auto w-full max-w-[480px]"
+                  className="landing-brand-pixel mx-auto h-auto w-full max-w-[260px]"
                 />
                 <figcaption className="mt-3 text-center text-sm leading-7 text-muted-foreground">
                   {copy.mascot.caption}

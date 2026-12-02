@@ -161,7 +161,7 @@ export const landingCopy = {
     brand: {
       title: "Apsara",
       subtitle: "AI Coding Assistant",
-      logoAlt: "Makor, the Apsara Agentic logo",
+      logoAlt: "Apsara Agentic app icon",
     },
     header: {
       navItems: [
@@ -247,9 +247,9 @@ export const landingCopy = {
       ],
       humanLoopEyebrow: "You decide",
       humanLoopText: "Review the changes, approve the edits, and check the results.",
-      toneEyebrow: "Meet Makor",
+      toneEyebrow: "Apsara artwork",
       toneText:
-        "Makor is Apsara’s pixel mascot, keeping you company while the coding assistant works.",
+        "The artwork takes inspiration from Khmer classical dance.",
       tailTitle: "Your project. Your model. Your decisions.",
       tailDescription:
         "Choose a model provider or use Ollama locally. Review edits, approve commands, and keep a record of the work on your machine.",
@@ -394,12 +394,12 @@ export const landingCopy = {
         "Khmer-inspired artwork and a hands-on developer give Apsara its identity.",
       mascot: {
         eyebrow: "The mascot",
-        title: "Meet Makor",
+        title: "The Apsara dancer",
         description:
-          "Makor is the face of Apsara’s coding assistant. This pixel Makara takes inspiration from Khmer art, with a gold crest, a curled trunk, and a blue eye.",
+          "A gold crown and blue sash bring Khmer classical dance into Apsara’s pixel artwork.",
         activityDescription:
-          "During a coding task, Makor appears beside the current activity as Apsara thinks, uses tools, or waits for your approval.",
-        imageAlt: "Makor, a gold pixel Makara with a curled trunk and blue eye",
+          "In the terminal, the dancer changes pose as Apsara thinks, uses tools, or waits for your approval.",
+        imageAlt: "A pixel-art Apsara dancer with a gold crown and blue sash",
         caption: "Khmer-inspired, pixel by pixel.",
         motionLabel: "Prefer a still mascot?",
       },
@@ -465,7 +465,7 @@ export const landingCopy = {
     brand: {
       title: "Apsara",
       subtitle: "ជំនួយការ AI សម្រាប់សរសេរកូដ",
-      logoAlt: "Makor ជានិមិត្តសញ្ញារបស់ Apsara Agentic",
+      logoAlt: "និមិត្តសញ្ញារបស់ Apsara Agentic",
     },
     header: {
       navItems: [
@@ -551,9 +551,9 @@ export const landingCopy = {
       ],
       humanLoopEyebrow: "ការសម្រេចចិត្តនៅលើអ្នក",
       humanLoopText: "ពិនិត្យការកែប្រែ អនុម័តការអនុវត្ត និងមើលលទ្ធផលត្រួតពិនិត្យ។",
-      toneEyebrow: "ស្គាល់ Makor",
+      toneEyebrow: "សិល្បៈរបស់ Apsara",
       toneText:
-        "Makor ជាតួអង្គ pixel តំណាងឱ្យ Apsara ដែលនៅក្បែរអ្នកពេលជំនួយការសរសេរកូដកំពុងធ្វើការ។",
+        "ស្នាដៃនេះទទួលបានការបំផុសគំនិតពីរបាំបុរាណខ្មែរ។",
       tailTitle: "គម្រោងរបស់អ្នក។ ម៉ូដែលរបស់អ្នក។ ការសម្រេចចិត្តរបស់អ្នក។",
       tailDescription:
         "ជ្រើសរើសអ្នកផ្ដល់សេវាម៉ូដែល ឬប្រើ Ollama ក្នុងម៉ាស៊ីន។ ពិនិត្យការកែប្រែ អនុម័តពាក្យបញ្ជា និងរក្សាទុកកំណត់ត្រាការងារក្នុងម៉ាស៊ីនរបស់អ្នក។",
@@ -698,14 +698,14 @@ export const landingCopy = {
         "សិល្បៈដែលបំផុសគំនិតពីខ្មែរ និងការងាររបស់អ្នកអភិវឌ្ឍន៍ ជាផ្នែកនៃអត្តសញ្ញាណរបស់ Apsara។",
       mascot: {
         eyebrow: "តួអង្គតំណាង",
-        title: "ស្គាល់ Makor",
+        title: "តួអង្គអប្សរា",
         description:
-          "Makor ជាតួអង្គតំណាងឱ្យជំនួយការសរសេរកូដរបស់ Apsara។ តួអង្គមករបែប pixel នេះបំផុសគំនិតពីសិល្បៈខ្មែរ ដោយមានក្បាលលម្អពណ៌មាស ប្រមោយកោង និងភ្នែកពណ៌ខៀវ។",
+          "ម្កុដពណ៌មាស និងស្បៃពណ៌ខៀវក្នុងសិល្បៈ pixel របស់ Apsara មានការបំផុសគំនិតពីរបាំបុរាណខ្មែរ។",
         activityDescription:
-          "ពេលអ្នកធ្វើការលើកូដ Makor បង្ហាញនៅក្បែរសកម្មភាពបច្ចុប្បន្ន ខណៈ Apsara កំពុងគិត ប្រើឧបករណ៍ ឬរង់ចាំការអនុម័តពីអ្នក។",
-        imageAlt: "Makor ជាតួអង្គមករបែប pixel ពណ៌មាស មានប្រមោយកោង និងភ្នែកពណ៌ខៀវ",
+          "នៅក្នុងស្ថានីយ តួអង្គអប្សរាផ្លាស់ប្តូរកាយវិការនៅពេល Apsara កំពុងគិត ប្រើឧបករណ៍ ឬរង់ចាំការអនុម័តពីអ្នក។",
+        imageAlt: "តួអង្គអប្សរាបែប pixel មានម្កុដពណ៌មាស និងស្បៃពណ៌ខៀវ",
         caption: "បំផុសគំនិតពីសិល្បៈខ្មែរ បង្កើតជារូបរាង pixel។",
-        motionLabel: "ចង់ឱ្យ Makor នៅស្ងៀម?",
+        motionLabel: "ចង់ឱ្យតួអង្គនៅស្ងៀម?",
       },
       developer: {
         eyebrow: "អ្នកអភិវឌ្ឍន៍",

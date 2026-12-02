@@ -5,7 +5,7 @@ import type { LandingCopy, LandingLocale } from "@/language/landing-copy";
 import { siteRoutes } from "@/utils/constants/site-routes";
 import { cn } from "@/lib/utils";
 
-const logoSrc = "/assets/makor/head.png";
+const logoSrc = "/assets/brand/app-icon.png";
 
 type LandingFooterProps = {
   brand: LandingCopy["brand"];
@@ -37,7 +37,7 @@ export default function LandingFooter({
                   width={44}
                   height={44}
                   sizes="44px"
-                  className="landing-makor-pixel size-11 object-contain"
+                  className="landing-brand-pixel size-11 object-contain"
                 />
                 <div>
                   <p className="font-heading text-lg font-bold tracking-tight text-foreground">

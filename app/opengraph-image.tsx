@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 export const alt =
-  "Apsara Agentic: your coding agent, inside your repo, with Makor";
+  "Apsara Agentic: your coding agent, inside your repo";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -11,8 +11,8 @@ export default async function OpenGraphImage() {
   const [pixelFont, bodyFont, sprite, head] = await Promise.all([
     readFile(join(process.cwd(), "app/fonts/PressStart2P-Regular.ttf")),
     readFile(join(process.cwd(), "app/fonts/NotoSansKhmer-400.ttf")),
-    readFile(join(process.cwd(), "public/assets/makor/mascot.png")),
-    readFile(join(process.cwd(), "public/assets/makor/head.png")),
+    readFile(join(process.cwd(), "public/assets/brand/mascot.png")),
+    readFile(join(process.cwd(), "public/assets/brand/app-icon.png")),
   ]);
   return new ImageResponse(
     (
@@ -41,7 +41,7 @@ export default async function OpenGraphImage() {
             {/* Native image elements are required by ImageResponse. */}
             <img
               src={`data:image/png;base64,${head.toString("base64")}`}
-              alt="Makor, the Apsara Agentic logo"
+              alt="Apsara Agentic app icon"
               width={60}
               height={60}
             />
@@ -87,9 +87,10 @@ export default async function OpenGraphImage() {
           {/* ImageResponse requires a native image element for embedded artwork. */}
           <img
             src={`data:image/png;base64,${sprite.toString("base64")}`}
-            alt="Makor pixel mascot"
-            width={490}
+            alt="Apsara dancer in pixel art"
+            width={244}
             height={327}
+            style={{ marginLeft: 78 }}
           />
         </div>
         <div

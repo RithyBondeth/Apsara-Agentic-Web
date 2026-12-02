@@ -47,13 +47,13 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* Makor brand palette. Light mode uses deeper gold and blue for readable text;
+/* Apsara brand palette. Light mode uses deeper gold and blue for readable text;
    buttons and pixel artwork retain the approved mascot colors. */
 :root {
-  --makor-gold: #FAD88F;
-  --makor-blue: #6096FA;
-  --makor-charcoal: #181C25;
-  --makor-ivory: #F5F1E9;
+  --apsara-gold: #FAD88F;
+  --apsara-blue: #6096FA;
+  --apsara-charcoal: #181C25;
+  --apsara-ivory: #F5F1E9;
   color-scheme: light;
 
   --l-ground: #F5F1E9;
@@ -73,9 +73,9 @@
   --l-spectrum-3: #825B28;
   --l-spectrum-4: #295CA3;
 
-  --l-btn-from: var(--makor-gold);
-  --l-btn-to: var(--makor-gold);
-  --l-btn-fg: var(--makor-charcoal);
+  --l-btn-from: var(--apsara-gold);
+  --l-btn-to: var(--apsara-gold);
+  --l-btn-fg: var(--apsara-charcoal);
   --l-btn-shadow: #181C2514;
   --l-glow-a: #6096FA0A;
   --l-glow-b: #FAD88F0A;
@@ -137,30 +137,30 @@
   --l-ground: #12151D;
   --l-surface: #181C25;
   --l-surface-high: #202632;
-  --l-ink: var(--makor-ivory);
+  --l-ink: var(--apsara-ivory);
   --l-ink-muted: #A9ADB7;
   --l-line: #303743;
 
-  --l-accent: var(--makor-gold);
+  --l-accent: var(--apsara-gold);
   --l-accent-strong: #E7BF72;
   --l-accent-soft: #FCE5B5;
-  --l-on-accent: var(--makor-charcoal);
+  --l-on-accent: var(--apsara-charcoal);
 
-  --l-spectrum-1: var(--makor-gold);
-  --l-spectrum-2: var(--makor-blue);
-  --l-spectrum-3: var(--makor-gold);
-  --l-spectrum-4: var(--makor-blue);
+  --l-spectrum-1: var(--apsara-gold);
+  --l-spectrum-2: var(--apsara-blue);
+  --l-spectrum-3: var(--apsara-gold);
+  --l-spectrum-4: var(--apsara-blue);
 
-  --l-btn-from: var(--makor-gold);
-  --l-btn-to: var(--makor-gold);
-  --l-btn-fg: var(--makor-charcoal);
+  --l-btn-from: var(--apsara-gold);
+  --l-btn-to: var(--apsara-gold);
+  --l-btn-fg: var(--apsara-charcoal);
   --l-btn-shadow: #00000026;
   --l-glow-a: #6096FA0A;
   --l-glow-b: #FAD88F0A;
   --l-glow-center: #FAD88F0A;
   --l-tile-from: #FAD88F0F;
   --l-tile-to: #FAD88F0F;
-  --l-tile-fg: var(--makor-gold);
+  --l-tile-fg: var(--apsara-gold);
   --l-term-top: #181C25;
   --l-term-bottom: #12151D;
   --l-term-glow-a: #6096FA00;

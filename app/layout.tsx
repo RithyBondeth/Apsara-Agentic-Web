@@ -69,14 +69,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(origin),
-    title: "Apsara Agentic | Meet Makor",
+    title: "Apsara Agentic | Local coding agent",
     description:
-      "Meet Makor, your pixel coding companion. Read, edit, and verify code in your local workspace with your own model provider and reviewable changes.",
+      "Read, edit, and verify code in your local workspace with your own model provider and reviewable changes.",
     applicationName: "Apsara Agentic",
-    icons: {
-      icon: "/assets/makor/head.png",
-      shortcut: "/assets/makor/head.png",
-    },
     keywords: [
       "Apsara",
       "agentic coding",
@@ -85,7 +81,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "CLI assistant",
     ],
     openGraph: {
-      title: "Apsara Agentic | Meet Makor",
+      title: "Apsara Agentic | Local coding agent",
       description:
         "A local coding agent with your model provider, reviewable edits, and no Apsara account required.",
       images: [
@@ -93,7 +89,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: socialImage,
           width: 1200,
           height: 630,
-          alt: "Apsara Agentic and Makor, your pixel coding companion",
+          alt: "Apsara Agentic with Khmer-inspired pixel artwork",
         },
       ],
       siteName: "Apsara Agentic",
@@ -101,7 +97,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Apsara Agentic | Meet Makor",
+      title: "Apsara Agentic | Local coding agent",
       description:
         "Install locally, bring your own model API key, and keep your coding workflow on your machine.",
       images: [socialImage],

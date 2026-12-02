@@ -1,4 +1,4 @@
-/* Refinements to the existing landing layout. Shared Makor tokens live in globals.css. */
+/* Refinements to the existing landing layout. Shared Apsara tokens live in globals.css. */
 .landing-preserved :where(a, button, input, [tabindex]):focus-visible {
   outline: 2px solid var(--l-accent);
   outline-offset: 4px;
@@ -26,7 +26,7 @@
 .landing-preserved-hero [data-hero="title"] > .landing-gradient-text {
   display: block;
 }
-.landing-makor-companion {
+.landing-brand-companion {
   position: absolute;
   top: -88px;
   right: 12px;
@@ -37,22 +37,14 @@
 .landing-preserved-hero .landing-editor-stage {
   margin-top: 3rem;
 }
-.landing-makor-float {
-  animation: landing-makor-float 6s ease-in-out infinite;
+.landing-brand-float {
+  animation: landing-brand-float 6s ease-in-out infinite;
   image-rendering: pixelated;
 }
-.landing-makor-pixel {
+.landing-brand-pixel {
   image-rendering: pixelated;
 }
-.landing-makor-caption {
-  display: none;
-  margin-top: -12px;
-  font-family: var(--font-ibm-plex-mono), monospace;
-  font-size: 10px;
-  color: var(--l-accent);
-  text-align: center;
-}
-.landing-cta-makor {
+.landing-cta-mascot {
   filter: drop-shadow(0 14px 24px var(--l-btn-shadow));
 }
 .landing-preserved .landing-bento-card {
@@ -70,7 +62,7 @@
 .landing-install-copy-feedback {
   min-height: 1.5rem;
 }
-@keyframes landing-makor-float {
+@keyframes landing-brand-float {
   0%,
   100% {
     transform: translateY(0);
@@ -86,7 +78,7 @@
   .landing-preserved-hero .landing-editor-stage {
     margin-top: 4rem;
   }
-  .landing-makor-companion {
+  .landing-brand-companion {
     right: 4px;
   }
 }
@@ -97,17 +89,13 @@
   .landing-preserved-hero [data-hero="copy"] {
     line-height: 1.8;
   }
-  .landing-makor-companion {
+  .landing-brand-companion {
     width: 140px;
     top: -84px;
   }
-  .landing-makor-caption {
-    font-size: 9px;
-    margin-top: -8px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
-  .landing-makor-float {
+  .landing-brand-float {
     animation: none;
   }
 }
@@ -140,7 +128,7 @@
   }
 }
 
-/* A quieter version of the existing layout, using Makor's brand colors. */
+/* A quieter version of the existing layout, using Apsara’s brand colors. */
 .landing-preserved .landing-gradient-text {
   background: none;
   color: var(--l-spectrum-2);
@@ -172,7 +160,7 @@
   box-shadow: none;
 }
 .landing-preserved :is(.landing-editor-shell, .landing-terminal-shell) {
-  background: var(--makor-charcoal);
+  background: var(--apsara-charcoal);
   border: 1px solid var(--l-term-line);
   box-shadow: 0 18px 48px rgb(0 0 0 / 16%);
 }
@@ -182,11 +170,11 @@
 .landing-preserved .landing-syntax-violet,
 .landing-preserved .landing-syntax-pink,
 .landing-preserved .landing-syntax-green {
-  color: var(--makor-gold);
+  color: var(--apsara-gold);
 }
 .landing-preserved .landing-syntax-blue,
 .landing-preserved .landing-syntax-cyan {
-  color: var(--makor-blue);
+  color: var(--apsara-blue);
 }
 
 /* Khmer craft: original floral linework, layered frames, and gold detailing. */
@@ -289,7 +277,7 @@
   height: auto;
 }
 .landing-preserved .landing-editor-shell {
-  border-color: color-mix(in srgb, var(--makor-gold) 28%, var(--l-term-line));
+  border-color: color-mix(in srgb, var(--apsara-gold) 28%, var(--l-term-line));
   border-radius: 4px 20px 4px 20px;
 }
 .landing-preserved .landing-editor-stage {
@@ -363,7 +351,7 @@
   transform: translateX(-50%);
   opacity: 0.22;
 }
-.landing-preserved .landing-cta-makor {
+.landing-preserved .landing-cta-mascot {
   position: relative;
 }
 .heritage-footer-divider {
@@ -430,7 +418,7 @@
   margin: 0 auto 20px;
   opacity: 0.75;
 }
-.landing-nav-bar > a .landing-makor-pixel {
+.landing-nav-bar > a .landing-brand-pixel {
   transition: rotate 500ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .landing-brand-wordmark {
@@ -464,7 +452,7 @@
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .landing-nav-bar > a:hover .landing-makor-pixel {
+  .landing-nav-bar > a:hover .landing-brand-pixel {
     rotate: -6deg;
   }
 }
@@ -560,7 +548,7 @@
 }
 .landing-preserved [data-editor-tab] {
   position: relative;
-  color: var(--makor-gold);
+  color: var(--apsara-gold);
 }
 .landing-preserved [data-editor-tab]::after {
   content: "";
@@ -568,7 +556,7 @@
   inset-inline: 12px;
   bottom: -1px;
   height: 1px;
-  background: var(--makor-gold);
+  background: var(--apsara-gold);
 }
 .landing-editor-progress {
   position: absolute;
@@ -579,8 +567,8 @@
   background: linear-gradient(
     90deg,
     transparent,
-    var(--makor-gold) 65%,
-    var(--makor-blue)
+    var(--apsara-gold) 65%,
+    var(--apsara-blue)
   );
 }
 
