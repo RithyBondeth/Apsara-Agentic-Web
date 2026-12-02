@@ -1,41 +1,37 @@
 import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import localFont from "next/font/local";
-import { IBM_Plex_Mono, Ubuntu } from "next/font/google";
 import { getInitialLandingLocale } from "@/utils/functions/get-initial-landing-locale";
 import { ThemeProvider } from "@/components/theme-provider";
 import "./globals.css";
-import "./landing.css";
+import "./apsara-site.css";
+import "./apsara-showcase.css";
 
-const ubuntu = Ubuntu({
+const ubuntu = localFont({
+  src: [
+    { path: "./fonts/Ubuntu-Light.ttf", weight: "300", style: "normal" },
+    { path: "./fonts/Ubuntu-Regular.ttf", weight: "400", style: "normal" },
+    { path: "./fonts/Ubuntu-Medium.ttf", weight: "500", style: "normal" },
+    { path: "./fonts/Ubuntu-Bold.ttf", weight: "700", style: "normal" },
+  ],
   variable: "--font-ubuntu",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  variable: "--font-ibm-plex-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-// Serve the signature pixel font locally for predictable first-visit branding.
-const pressStart2P = localFont({
-  src: "./fonts/PressStart2P-Regular.ttf",
-  variable: "--font-pixel",
-  weight: "400",
   display: "swap",
 });
 
 const notoSansKhmer = localFont({
   src: "./fonts/NotoSansKhmer-Variable.ttf",
   variable: "--font-khmer",
-  weight: "100 900",
+  weight: "100 700",
   style: "normal",
   display: "swap",
-  declarations: [{ prop: "font-stretch", value: "62.5% 100%" }],
+});
+
+const jetbrainsMono = localFont({
+  src: "./fonts/JetBrainsMono-Variable.ttf",
+  variable: "--font-jetbrains-mono",
+  weight: "100 800",
+  style: "normal",
+  display: "swap",
 });
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -69,21 +65,24 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(origin),
-    title: "Apsara Agentic | Local coding agent",
+    title: "Apsara Agentic | Local-first coding agent for desktop and terminal",
     description:
-      "Read, edit, and verify code in your local workspace with your own model provider and reviewable changes.",
+      "Read, edit, and verify code in your local workspace with your own model provider, approval-gated diffs, and recoverable checkpoints.",
     applicationName: "Apsara Agentic",
     keywords: [
       "Apsara",
+      "Apsara Agentic",
       "agentic coding",
-      "coding agent",
+      "local coding agent",
       "developer tools",
       "CLI assistant",
+      "MCP",
+      "Ollama",
     ],
     openGraph: {
-      title: "Apsara Agentic | Local coding agent",
+      title: "Apsara Agentic | Local-first coding agent",
       description:
-        "A local coding agent with your model provider, reviewable edits, and no Apsara account required.",
+        "A local coding agent with your model provider, reviewable edits, and no Apsara server in the middle.",
       images: [
         {
           url: socialImage,
@@ -97,16 +96,19 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: "Apsara Agentic | Local coding agent",
+      title: "Apsara Agentic | Local-first coding agent",
       description:
-        "Install locally, bring your own model API key, and keep your coding workflow on your machine.",
+        "Install locally, bring your own model API key or Ollama, and keep your coding workflow on your machine.",
       images: [socialImage],
     },
   };
 }
 
 export const viewport: Viewport = {
-  themeColor: "#181c25",
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#12151e" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f2ea" },
+  ],
 };
 
 export default async function RootLayout({
@@ -121,12 +123,12 @@ export default async function RootLayout({
       lang={initialLocale}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
-      className={`${ubuntu.variable} ${ibmPlexMono.variable} ${notoSansKhmer.variable} ${pressStart2P.variable} h-full antialiased`}
+      className={`${ubuntu.variable} ${notoSansKhmer.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-[var(--gold-dim)] selection:text-[var(--ink-primary)]">
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
+          defaultTheme="system"
           enableSystem
           disableTransitionOnChange
         >
