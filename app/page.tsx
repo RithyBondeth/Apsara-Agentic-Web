@@ -1,9 +1,8 @@
-import LandingHome from "@/components/landing/landing-home";
+import HomeView from "@/components/apsara/home-view";
 import { getInitialLandingLocale } from "@/utils/functions/get-initial-landing-locale";
-import "./home.css";
 
 export default async function Home() {
   const initialLocale = await getInitialLandingLocale();
 
-  return <LandingHome initialLocale={initialLocale} />;
+  return <HomeView initialLocale={initialLocale} />;
 }
